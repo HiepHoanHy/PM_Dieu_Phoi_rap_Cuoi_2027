@@ -29,6 +29,10 @@ Mở link trên, kéo xuống mục **Assets**, bấm file `ChayShow-2027-RC01-S
 3. Mở **Chạy Show** từ biểu tượng trên màn hình.
 4. Đọc [hướng dẫn sử dụng](https://www.rapcuoi.com/huong-dan-chay-show).
 
+## Chỉ cần karaoke?
+
+**Karaoke Cưới** là bản riêng, nhẹ hơn: khách quét mã QR trên TV, chọn bài YouTube trên điện thoại. [Tải Karaoke Cưới](https://github.com/HiepHoanHy/PM_Dieu_Phoi_rap_Cuoi_2027/releases/tag/karaoke-cuoi-1.0.0) (khoảng 63 MB) · [Hướng dẫn](https://www.rapcuoi.com/huong-dan-karaoke-cuoi)
+
 ## Liên kết
 
 [Trang Chạy Show](https://www.rapcuoi.com/chay-show) · [Hướng dẫn](https://www.rapcuoi.com/huong-dan-chay-show) · [Liên hệ](https://www.rapcuoi.com/lien-he) · [Chính sách quyền riêng tư](https://www.rapcuoi.com/chinh-sach-rieng-tu)
