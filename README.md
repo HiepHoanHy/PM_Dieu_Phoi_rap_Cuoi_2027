@@ -31,7 +31,7 @@ Mở link trên, kéo xuống mục **Assets**, bấm file `ChayShow-2027-RC01-S
 
 ## Chỉ cần karaoke?
 
-**Karaoke Cưới** là bản riêng, nhẹ hơn: khách quét mã QR trên TV, chọn bài YouTube trên điện thoại. [Tải Karaoke Cưới](https://github.com/HiepHoanHy/PM_Dieu_Phoi_rap_Cuoi_2027/releases/tag/karaoke-cuoi-1.0.0) (khoảng 63 MB) · [Hướng dẫn](https://www.rapcuoi.com/huong-dan-karaoke-cuoi)
+**Karaoke Cưới** là bản riêng, nhẹ hơn: khách quét mã QR trên TV, chọn bài YouTube trên điện thoại. [Tải Karaoke Cưới](https://github.com/HiepHoanHy/PM_Dieu_Phoi_rap_Cuoi_2027/releases/tag/karaoke-cuoi-1.0.0-26-12) (khoảng 63 MB) · [Hướng dẫn](https://www.rapcuoi.com/huong-dan-karaoke-cuoi)
 
 ## Liên kết
 
